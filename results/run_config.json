@@ -1,0 +1,30 @@
+{
+  "opencv_version": "5.0.0",
+  "baseline": {
+    "ksize": 3,
+    "blockSize": 5,
+    "k": 0.04,
+    "alpha": 0.01,
+    "NMS": "3x3 dilate local-max, plateau rule: keep top-most/left-most pixel of equal-response group (8-connected)",
+    "border": "exclude detections with margin = ksize//2 + blockSize//2 + 1 px"
+  },
+  "det_trace_epsilon": 1e-10,
+  "noise": {
+    "distribution": "zero-mean Gaussian",
+    "std": 0.02,
+    "clip": "[0,1]",
+    "seed": 123
+  },
+  "matching": {
+    "tolerance_px": 3.0,
+    "rule": "one-to-one, shortest-first"
+  },
+  "timing": {
+    "warmup_runs": 1,
+    "timed_runs": 5,
+    "statistic": "median",
+    "includes": "response+threshold+NMS+coordinates per detector, gradients NOT shared between detectors (OpenCV recomputes internally)"
+  },
+  "n_images_loaded": 4,
+  "n_metric_rows": 49
+}

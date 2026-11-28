@@ -1,0 +1,4 @@
+opencv-python>=5.0.0
+numpy>=2.0
+scikit-image==0.25.2
+matplotlib

@@ -1,0 +1,5 @@
+image,shape,median_ms_3detectors
+synthetic,300x300,19.25
+synthetic_noisy,300x300,18.9
+structured,512x512,50.95
+textured,600x400,47.41
